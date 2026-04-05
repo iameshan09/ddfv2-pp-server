@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  </head>
+  <body>
+    {{>header}}
+    <div style="max-width: 600px; margin: 2rem auto; background: white; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); overflow: hidden;">
+        <div style="padding: 2rem; min-height: 400px;">
+            <h2 style="color: #2A4365; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid #38B2AC; display: inline-block;">{{subject}}</h2>
+            <p>Dear {{receiverName}},</p>
+            <p style="text-align: justify;">To continue, please use the following one-time password (OTP) to verify your identity. This code is valid for 5 minutes.</p>
+             <h2>{{otp}}</h2>
+            <p>If you did not request this verification, please ignore this message.</p>
+            <p><strong>{{from}}</strong></p>
+        </div>
+    </div>
+    {{>footer}}
+  </body>
+</html>
+
+
+
+
+

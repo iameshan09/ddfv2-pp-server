@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  </head>
+  <body>
+    {{>header}}
+    <div style="max-width: 600px; margin: 2rem auto; background: white; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); overflow: hidden;">
+        <div style="padding: 2rem; min-height: 400px;">
+            <h2 style="color: #2A4365; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid #38B2AC; display: inline-block;">{{subject}}</h2>
+            <p>Dear {{invitee}},</p>
+            <p style="text-align: justify;">{{inviter}} has shared his/her document with you. Click below button to view the document.</p>
+            <div style="text-align: center;">
+                <a href={{{href}}} style="display: inline-flex; align-items: center; padding: 0.75rem 1.5rem; background: #4299E1; color: white !important; text-decoration: none; border-radius: 6px; font-weight: 600; margin: 1.5rem 0;">
+                    VIEW
+                </a>
+            </div>
+            <p>Best regards</p>
+            <p><strong>{{sender}}</strong></p>
+        </div>
+    </div>
+    {{>footer}}
+  </body>
+</html>
+
+
+
+
